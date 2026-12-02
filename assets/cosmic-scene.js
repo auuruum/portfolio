@@ -2,7 +2,7 @@
   "use strict";
   const assetRoot = new URL("./", document.currentScript.src);
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  let stage, video, player;
+  let stage, video;
   let expanded = false;
   let scheduled = false;
   let started = false;
@@ -36,33 +36,11 @@
     scheduled = true;
     requestAnimationFrame(sync);
   }
-  async function start() {
+  function start() {
     if (started || motion.matches) return;
     started = true;
-    const source = "https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8";
-    if (!window.Hls) {
-      await new Promise((resolve) => {
-        const script = document.createElement("script");
-        script.src = "https://cdn.jsdelivr.net/npm/hls.js@latest";
-        script.onload = resolve;
-        script.onerror = resolve;
-        document.head.append(script);
-      });
-    }
-    if (window.Hls?.isSupported()) {
-      player = new window.Hls({ capLevelToPlayerSize: true, maxBufferLength: 16, maxMaxBufferLength: 24 });
-      player.on(window.Hls.Events.ERROR, (_event, data) => {
-        if (data.fatal) {
-          stage.classList.remove("is-playing");
-          stage.dataset.mediaError = data.details;
-          player.destroy();
-        }
-      });
-      player.loadSource(source);
-      player.attachMedia(video);
-    } else if (video.canPlayType("application/vnd.apple.mpegurl")) {
-      video.src = source;
-    }
+    // Self-hosted loop: served from GitHub Pages alongside the site.
+    video.src = new URL("cosmos.mp4", assetRoot).href;
     playback();
   }
   function mount() {

@@ -1693,6 +1693,32 @@ main {
     #08080a;
 }
 
+.app-card {
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.app-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--app);
+}
+
+/* Covers the card; .project-links (z-index 4) stays clickable above it. */
+.app-card .card-link {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: inherit;
+}
+
+.app-card .card-link:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: -4px;
+}
+
+.app-card .card-copy {
+  z-index: auto;
+}
+
 .app-card.gimbly {
   --app: #ff6b4d;
 }

@@ -1477,6 +1477,7 @@ main {
   grid-column: span 6;
 }
 
+.project-group--apps .project-card,
 .project-group--bebraland .project-card,
 .project-group--cs2 .project-card {
   grid-column: span 4;
@@ -1679,5 +1680,67 @@ main {
 @media (max-width: 620px) {
   .nav-pill > a[href="#top"]:not(.brand-mark) {
     display: none;
+  }
+}
+
+.app-card {
+  --app: #6474fa;
+  min-height: 520px;
+  border-color: color-mix(in srgb, var(--app) 42%, transparent);
+  background:
+    radial-gradient(circle at 80% 16%, color-mix(in srgb, var(--app) 26%, transparent), transparent 15rem),
+    linear-gradient(135deg, color-mix(in srgb, var(--app) 14%, transparent), transparent),
+    #08080a;
+}
+
+.app-card.gimbly {
+  --app: #ff6b4d;
+}
+
+.app-card.copy-without-background {
+  --app: #7a3ff2;
+}
+
+.app-card .platform-logo {
+  width: 150px;
+  height: 150px;
+  border: 0;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.4);
+}
+
+.app-card .platform-logo img {
+  position: static;
+  object-fit: contain;
+}
+
+.project-card.app-card:hover .platform-logo img {
+  transform: none;
+}
+
+.app-card .card-copy h3 {
+  font-size: clamp(1.55rem, 2.6vw, 2.3rem);
+}
+
+.app-card .project-links a:hover {
+  border-color: color-mix(in srgb, var(--app) 80%, #fff 20%);
+  background: color-mix(in srgb, var(--app) 24%, transparent);
+}
+
+@media (max-width: 1240px) {
+  .app-card .platform-logo {
+    width: 104px;
+    height: 104px;
+    border-radius: 24px;
+  }
+}
+
+@media (max-width: 620px) {
+  .app-card {
+    min-height: 440px;
+  }
+
+  .app-card .platform-logo {
+    width: 118px;
+    height: 118px;
   }
 }

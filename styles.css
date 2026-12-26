@@ -640,13 +640,6 @@ main {
     #101211;
 }
 
-.project-visual.discord {
-  background:
-    radial-gradient(circle at 70% 30%, rgba(88, 101, 242, 0.65), transparent 18rem),
-    radial-gradient(circle at 20% 80%, rgba(137, 170, 204, 0.42), transparent 20rem),
-    linear-gradient(135deg, #111, #080808);
-}
-
 .stack-section {
   border-top: 1px solid var(--stroke);
 }
@@ -1719,12 +1712,30 @@ main {
   z-index: auto;
 }
 
+/* The dot texture would sit on top of the text and logos here. */
+.app-card::after {
+  display: none;
+}
+
 .app-card.gimbly {
   --app: #ff6b4d;
 }
 
 .app-card.copy-without-background {
   --app: #7a3ff2;
+}
+
+.app-card.discord-bot {
+  --app: #5865f2;
+}
+
+.project-group--bebraland .app-card {
+  min-height: 420px;
+}
+
+.app-card.discord-bot .platform-logo {
+  background: #5865f2;
+  color: #fff;
 }
 
 .app-card .platform-logo {

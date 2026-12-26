@@ -31,7 +31,7 @@
       data-page-font href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261226-forks" data-page-style />
+    <link rel="stylesheet" href="styles.css?v=20261226-weather-icons" data-page-style />
     <link rel="stylesheet" href="assets/icons.css" />
   </head>
   <body>
@@ -218,25 +218,39 @@
               <p class="section-note">An independent weather-station build split into sensor hardware and a display interface.</p>
             </div>
             <div class="bento-grid">
-              <a class="project-card hardware-card" href="https://github.com/auuruum/Weather-Station-DIY-DISPLAY" target="_blank" rel="noreferrer">
-                <div class="project-visual hardware"></div>
+              <article class="project-card platform-card app-card icon-card weather-display">
+                <a class="card-link" href="https://github.com/auuruum/Weather-Station-DIY-DISPLAY" target="_blank" rel="noreferrer" aria-label="Open Weather Station Display on GitHub"></a>
+                <div class="platform-bg" aria-hidden="true">
+                  <span class="platform-logo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="cloud-sun"><path d="M12 2v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="M20 12h2" /><path d="m19.07 4.93-1.41 1.41" /><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128" /><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z" /></svg></span>
+                  <span class="platform-rings"></span>
+                </div>
                 <div class="card-copy">
                   <span>Arduino display</span>
-                  <h3>Weather Station DIY Display</h3>
-                  <p>Hardware-facing interface for live sensor readings.</p>
+                  <h3>Display</h3>
+                  <p>ESP32 with a 2.2-inch TFT: live readings, hourly and daily forecasts, and advice on what to wear.</p>
+                  <div class="project-links">
+                    <a href="https://github.com/auuruum/Weather-Station-DIY-DISPLAY" target="_blank" rel="noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-up-right"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></a>
+                    <a href="assets/weather/display-wiring.webp" target="_blank" rel="noreferrer">Wiring <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-up-right"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></a>
+                  </div>
                 </div>
-                <b>Open <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-up-right"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg> <em>Display</em></b>
-              </a>
+              </article>
 
-              <a class="project-card hardware-card" href="https://github.com/auuruum/Weather-Station-DIY-SENSORS" target="_blank" rel="noreferrer">
-                <div class="project-visual sensors"></div>
+              <article class="project-card platform-card app-card icon-card weather-sensors">
+                <a class="card-link" href="https://github.com/auuruum/Weather-Station-DIY-SENSORS" target="_blank" rel="noreferrer" aria-label="Open Weather Station Sensors on GitHub"></a>
+                <div class="platform-bg" aria-hidden="true">
+                  <span class="platform-logo"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="thermometer"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z" /></svg></span>
+                  <span class="platform-rings"></span>
+                </div>
                 <div class="card-copy">
                   <span>Arduino sensors</span>
-                  <h3>Weather Station DIY Sensors</h3>
-                  <p>Sensor node that collects environmental data for the station.</p>
+                  <h3>Sensors</h3>
+                  <p>ESP32 with DHT11 and BMP280 sensors. Shares temperature, humidity, and pressure over Wi-Fi.</p>
+                  <div class="project-links">
+                    <a href="https://github.com/auuruum/Weather-Station-DIY-SENSORS" target="_blank" rel="noreferrer">GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-up-right"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></a>
+                    <a href="assets/weather/sensors-wiring.webp" target="_blank" rel="noreferrer">Wiring <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-up-right"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg></a>
+                  </div>
                 </div>
-                <b>Open <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-up-right"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg> <em>Sensors</em></b>
-              </a>
+              </article>
             </div>
           </section>
 

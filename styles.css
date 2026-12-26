@@ -623,23 +623,6 @@ main {
   transform: translate(-50%, -50%);
 }
 
-.project-visual.hardware {
-  background:
-    linear-gradient(135deg, rgba(137, 170, 204, 0.35), transparent),
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.12) 0 1px, transparent 1px 28px),
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.08) 0 1px, transparent 1px 28px),
-    #111;
-}
-
-.project-visual.sensors {
-  background:
-    radial-gradient(circle at 28% 26%, rgba(27, 217, 106, 0.28), transparent 12rem),
-    radial-gradient(circle at 76% 72%, rgba(137, 170, 204, 0.32), transparent 14rem),
-    linear-gradient(45deg, transparent 0 46%, rgba(255, 255, 255, 0.08) 46% 54%, transparent 54%),
-    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.09) 0 1px, transparent 1px 18px),
-    #101211;
-}
-
 .stack-section {
   border-top: 1px solid var(--stroke);
 }
@@ -1703,6 +1686,14 @@ main {
   --app: #7a3ff2;
 }
 
+.app-card.weather-display {
+  --app: #3d8fd6;
+}
+
+.app-card.weather-sensors {
+  --app: #1fbf75;
+}
+
 .app-card.discord-bot {
   --app: #5865f2;
 }
@@ -1735,12 +1726,16 @@ main {
   --icon-size: 44px;
 }
 
-.project-group--cs2 .app-card {
-  min-height: 480px;
+.project-group--weather .app-card {
+  min-height: 420px;
 }
 
 .project-group--bebraland .app-card {
   min-height: 420px;
+}
+
+.project-group--cs2 .app-card {
+  min-height: 480px;
 }
 
 .app-card.discord-bot .platform-logo {

@@ -31,7 +31,7 @@
       data-page-font href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261226-no-intro" data-page-style />
+    <link rel="stylesheet" href="styles.css?v=20261226-ecosystem" data-page-style />
     <link rel="stylesheet" href="assets/icons.css" />
   </head>
   <body>
@@ -411,35 +411,28 @@
         </div>
       </section>
 
-      <section class="section ecosystem" aria-labelledby="ecosystem-title">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">The real differentiator</p>
-            <h2 id="ecosystem-title">Three forks.<br /><em>One ecosystem.</em></h2>
+      <!-- Two candidate designs. Keep one, then remove the other and the switcher. -->
+      <div id="ecosystem">
+        <section class="section ecosystem" data-variant="list" aria-labelledby="ecosystem-list-title">
+          <div class="section-head">
+            <h2 id="ecosystem-list-title">Three forks.<br /><em>One ecosystem.</em></h2>
+            <p class="section-note">Set a match up once. The server and the broadcast pick it up from there.</p>
           </div>
-          <p class="section-note">These are forks, not standalone copies: I connected three upstream projects so one match setup feeds the server, match layer, and broadcast HUD.</p>
+          <ul class="ecosystem-list">
+            <li><a class="fork-mat" href="https://github.com/BebraLand/matchzy-auto-tournament" target="_blank" rel="noreferrer"><strong>Auto Tournament</strong><p>You enter teams, players, nicknames, and logos here. Only here.</p></a></li>
+            <li><a class="fork-matchzy" href="https://github.com/BebraLand/MatchZy-Enhanced" target="_blank" rel="noreferrer"><strong>MatchZy Enhanced</strong><p>The CS2 server loads that match and runs it.</p></a></li>
+            <li><a class="fork-hud" href="https://github.com/BebraLand/JTs-Hud" target="_blank" rel="noreferrer"><strong>JTs HUD</strong><p>Viewers see the same names and logos on stream.</p></a></li>
+          </ul>
+        </section>
+        <section class="section ecosystem" data-variant="sentence" aria-labelledby="ecosystem-sentence-title" hidden>
+          <h2 class="ecosystem-sentence" id="ecosystem-sentence-title">Set the match up in <a class="fork-mat" href="https://github.com/BebraLand/matchzy-auto-tournament" target="_blank" rel="noreferrer">Auto Tournament</a>, play it on <a class="fork-matchzy" href="https://github.com/BebraLand/MatchZy-Enhanced" target="_blank" rel="noreferrer">MatchZy</a>, show it in <a class="fork-hud" href="https://github.com/BebraLand/JTs-Hud" target="_blank" rel="noreferrer">JTs HUD</a>.</h2>
+          <p class="section-note">Three forks I connected, so teams, players, and logos are entered only once.</p>
+        </section>
+        <div class="variant-switch" role="group" aria-label="Section design">
+          <button type="button" data-show="list" aria-pressed="true">1 List</button>
+          <button type="button" data-show="sentence" aria-pressed="false">2 Sentence</button>
         </div>
-        <div class="ecosystem-flow">
-          <article class="ecosystem-step">
-            <span>01 · Configure once</span>
-            <h3>MatchZy Auto Tournament</h3>
-            <p>Create the team, players, nicknames, and logos in MAT.</p>
-          </article>
-          <span class="flow-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-right"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span>
-          <article class="ecosystem-step">
-            <span>02 · Match goes live</span>
-            <h3>MatchZy Enhanced</h3>
-            <p>The same match data is used by the CS2 server and match layer.</p>
-          </article>
-          <span class="flow-arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-right"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span>
-          <article class="ecosystem-step">
-            <span>03 · Broadcast is ready</span>
-            <h3>JTs HUD</h3>
-            <p>Teams, players, names, and branding appear in the HUD automatically.</p>
-          </article>
-        </div>
-        <p class="ecosystem-caption"><strong>One source of truth.</strong> Build the match once in MAT — the rest of the stack picks it up.</p>
-      </section>
+      </div>
 
       <section class="section proof" aria-labelledby="proof-title">
         <div class="section-head">
@@ -609,6 +602,6 @@
         <button class="lightbox-nav" id="lightbox-next" type="button" aria-label="Next screenshot"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" data-icon="arrow-right"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></button>
       </div>
     </dialog>
-    <script src="script.js?v=20261019-discord-contact" data-page-script></script>
+    <script src="script.js?v=20261226-ecosystem" data-page-script></script>
   </body>
 </html>

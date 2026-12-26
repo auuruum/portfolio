@@ -96,6 +96,22 @@
 
     loadDownloadStats();
 
+    // Preview only: compare the two ecosystem designs. ?v=2 opens the second one.
+    const variantButtons = [...document.querySelectorAll(".variant-switch button")];
+    const showVariant = (name) => {
+      variantButtons.forEach((button) => button.setAttribute("aria-pressed", String(button.dataset.show === name)));
+      document.querySelectorAll("#ecosystem [data-variant]").forEach((section) => {
+        section.hidden = section.dataset.variant !== name;
+      });
+    };
+    variantButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        showVariant(button.dataset.show);
+        document.querySelector("#ecosystem").scrollIntoView();
+      });
+    });
+    if (new URLSearchParams(location.search).get("v") === "2") showVariant("sentence");
+
     const copyStatus = document.querySelector("#copy-status");
     let copyReset;
     onCleanup(() => clearTimeout(copyReset));

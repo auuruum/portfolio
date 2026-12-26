@@ -1053,28 +1053,6 @@ main {
   }
 }
 
-.project-visual.esports-hud {
-  background:
-    linear-gradient(135deg, rgba(137, 170, 204, 0.48), transparent 48%),
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.1) 0 1px, transparent 1px 22px),
-    linear-gradient(135deg, #182331, #080a0d 70%);
-}
-
-.project-visual.esports-tournament {
-  background:
-    radial-gradient(circle at 75% 20%, rgba(27, 217, 106, 0.35), transparent 13rem),
-    linear-gradient(135deg, transparent 0 48%, rgba(255, 255, 255, 0.1) 48% 49%, transparent 49%),
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.08) 0 1px, transparent 1px 30px),
-    #0b110e;
-}
-
-.project-visual.esports-plugin {
-  background:
-    radial-gradient(circle at 25% 25%, rgba(255, 176, 82, 0.35), transparent 12rem),
-    radial-gradient(circle at 80% 78%, rgba(137, 170, 204, 0.34), transparent 15rem),
-    linear-gradient(135deg, #17120c, #090909);
-}
-
 .proof {
   border-top: 1px solid var(--stroke);
 }
@@ -1727,6 +1705,38 @@ main {
 
 .app-card.discord-bot {
   --app: #5865f2;
+}
+
+.app-card.fork-hud {
+  --app: #5b9be6;
+}
+
+.app-card.fork-mat {
+  --app: #1bd96a;
+}
+
+.app-card.fork-matchzy {
+  --app: #ffb052;
+}
+
+/* Projects without a logo of their own. Forks never show the upstream logo. */
+.app-card.icon-card .platform-logo {
+  width: 96px;
+  height: 96px;
+  border: 1px solid color-mix(in srgb, var(--app) 40%, transparent);
+  border-radius: 24px;
+  background: color-mix(in srgb, var(--app) 16%, transparent);
+  color: var(--app);
+  box-shadow: none;
+  transform: none;
+}
+
+.app-card.icon-card .platform-logo .icon {
+  --icon-size: 44px;
+}
+
+.project-group--cs2 .app-card {
+  min-height: 480px;
 }
 
 .project-group--bebraland .app-card {
